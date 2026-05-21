@@ -1,0 +1,6 @@
+dependencies {
+    implementation(project(":common"))
+    implementation("org.springframework:spring-context")
+
+    testImplementation("org.springframework.boot:spring-boot-starter-test")
+}
